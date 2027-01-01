@@ -7,8 +7,8 @@ from collections import defaultdict
 LIMIT_PER_NAME = 10
 
 # 输入与输出文件路径
-INPUT_FILE = "mid/1.txt"
-OUTPUT_FILE = "mid/2.txt"
+INPUT_FILE = "e/1.txt"
+OUTPUT_FILE = "e/2.txt"
 # ================================================
 
 
