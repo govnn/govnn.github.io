@@ -4,7 +4,7 @@ from collections import defaultdict
 
 # ==================== 配置区 ====================
 # 每个 name 随机保留的最大数量（方便随时修改）
-LIMIT_PER_NAME = 10
+LIMIT_PER_NAME = 12
 
 # 输入与输出文件路径
 INPUT_FILE = "e/1.txt"
