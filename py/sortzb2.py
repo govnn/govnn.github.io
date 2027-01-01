@@ -50,7 +50,7 @@ with open(in1_file_path, 'r',  encoding='utf-8') as file:
         channel_name = name.split(' ')[0]
         
 
-        keywords = ["购", "推荐", "宣传", "酒店", "视频", "优选"]
+        keywords = ["购", "推荐", "宣传", "酒店", "视频", "优选", "4k", "4K", "三沙"]
         if any(keyword in name for keyword in keywords):
             continue
         
