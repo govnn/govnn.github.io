@@ -9,7 +9,7 @@ URL_A = "https://github.com/kakaxi-1/IPTV/raw/refs/heads/main/iptv.txt"
 FILTER_KEYWORDS = ["kakaxi", "mp4", "时间"]
 
 # 输出文件路径
-OUTPUT_FILE = "a/1.txt"
+OUTPUT_FILE = "e/1.txt"
 # ================================================
 
 
