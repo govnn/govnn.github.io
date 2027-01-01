@@ -47,6 +47,10 @@ jobs:
           git config --local user.email "6fybq3a5@nqmo.com"
           git config --local user.name "o1il"
           git add .
+          if git diff --staged --quiet; then
+            echo "没有需要提交的更改，跳过"
+            exit 0
+          fi
           git commit -m "Add generated files"
           #git pull --rebase
           git push -f
